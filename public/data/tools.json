@@ -25,28 +25,28 @@
       ]
     },
     "live": {
-      "githubStars": 234605,
-      "githubForks": 32281,
-      "openIssues": 4520,
+      "githubStars": 234898,
+      "githubForks": 32337,
+      "openIssues": 4630,
       "redditSentiment": 82,
       "redditMentions": 28,
       "marketplaceDownloads": 0,
       "marketplaceRating": 0,
-      "pushedAt": "2026-12-20T08:00:34Z",
-      "updatedAt": "2026-12-20T08:01:11.015Z",
+      "pushedAt": "2026-12-21T08:30:59Z",
+      "updatedAt": "2026-12-21T08:48:48.309Z",
       "hnMentions": 50,
       "hnSentiment": 80,
-      "hnPositiveHits": 33,
-      "hnNegativeHits": 11,
-      "githubWatchers": 888,
-      "githubUpdatedAt": "2026-12-20T07:59:53Z",
+      "hnPositiveHits": 28,
+      "hnNegativeHits": 10,
+      "githubWatchers": 887,
+      "githubUpdatedAt": "2026-12-21T08:47:55Z",
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:11.015Z",
-        "github": "2026-12-20T08:01:11.015Z"
+        "hackerNews": "2026-12-21T08:48:48.309Z",
+        "github": "2026-12-21T08:48:48.309Z"
       },
       "communityMentions": 50,
       "communitySentiment": 80,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:11.015Z"
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:48.309Z"
     },
     "dimensions": {
       "intelligence": 88,
@@ -57,12 +57,12 @@
       "community": 93
     },
     "trends": {
-      "githubStarsDelta": 286,
-      "githubForksDelta": 64,
-      "openIssuesDelta": 65,
+      "githubStarsDelta": 293,
+      "githubForksDelta": 56,
+      "openIssuesDelta": 110,
       "marketplaceDownloadsDelta": 0,
       "communityMentionsDelta": 0,
-      "comparedWith": "2026-12-19T07:50:08.967Z"
+      "comparedWith": "2026-12-20T08:01:11.015Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -104,28 +104,28 @@
       ]
     },
     "live": {
-      "githubStars": 110111,
-      "githubForks": 15187,
-      "openIssues": 888,
+      "githubStars": 110152,
+      "githubForks": 15194,
+      "openIssues": 897,
       "redditSentiment": 84,
       "redditMentions": 34,
       "marketplaceDownloads": 0,
       "marketplaceRating": 0,
-      "pushedAt": "2026-12-20T01:11:18Z",
-      "updatedAt": "2026-12-20T08:01:11.234Z",
-      "hnMentions": 28,
-      "hnSentiment": 77,
-      "hnPositiveHits": 15,
-      "hnNegativeHits": 7,
-      "githubWatchers": 582,
-      "githubUpdatedAt": "2026-12-20T07:57:13Z",
+      "pushedAt": "2026-12-21T00:39:25Z",
+      "updatedAt": "2026-12-21T08:48:47.618Z",
+      "hnMentions": 25,
+      "hnSentiment": 78,
+      "hnPositiveHits": 13,
+      "hnNegativeHits": 6,
+      "githubWatchers": 581,
+      "githubUpdatedAt": "2026-12-21T08:28:06Z",
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:11.234Z",
-        "github": "2026-12-20T08:01:11.234Z"
+        "hackerNews": "2026-12-21T08:48:47.618Z",
+        "github": "2026-12-21T08:48:47.618Z"
       },
-      "communityMentions": 28,
-      "communitySentiment": 77,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:11.234Z"
+      "communityMentions": 25,
+      "communitySentiment": 78,
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:47.618Z"
     },
     "dimensions": {
       "intelligence": 88,
@@ -137,11 +137,11 @@
     },
     "trends": {
       "githubStarsDelta": 41,
-      "githubForksDelta": 8,
-      "openIssuesDelta": 15,
+      "githubForksDelta": 7,
+      "openIssuesDelta": 9,
       "marketplaceDownloadsDelta": 0,
-      "communityMentionsDelta": 4,
-      "comparedWith": "2026-12-19T07:50:08.693Z"
+      "communityMentionsDelta": -3,
+      "comparedWith": "2026-12-20T08:01:11.234Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -183,28 +183,28 @@
       ]
     },
     "live": {
-      "githubStars": 139250,
-      "githubForks": 22034,
-      "openIssues": 30344,
+      "githubStars": 139437,
+      "githubForks": 22067,
+      "openIssues": 30331,
       "redditSentiment": 86,
       "redditMentions": 38,
       "marketplaceDownloads": 0,
       "marketplaceRating": 0,
-      "pushedAt": "2026-12-20T06:58:10Z",
-      "updatedAt": "2026-12-20T08:01:10.686Z",
-      "hnMentions": 42,
+      "pushedAt": "2026-12-21T06:43:39Z",
+      "updatedAt": "2026-12-21T08:48:47.693Z",
+      "hnMentions": 44,
       "hnSentiment": 67,
-      "hnPositiveHits": 37,
-      "hnNegativeHits": 19,
-      "githubWatchers": 672,
-      "githubUpdatedAt": "2026-12-20T07:57:33Z",
+      "hnPositiveHits": 40,
+      "hnNegativeHits": 20,
+      "githubWatchers": 675,
+      "githubUpdatedAt": "2026-12-21T08:48:38Z",
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:10.686Z",
-        "github": "2026-12-20T08:01:10.686Z"
+        "hackerNews": "2026-12-21T08:48:47.693Z",
+        "github": "2026-12-21T08:48:47.693Z"
       },
-      "communityMentions": 42,
+      "communityMentions": 44,
       "communitySentiment": 67,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:10.686Z"
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:47.693Z"
     },
     "dimensions": {
       "intelligence": 93,
@@ -215,12 +215,12 @@
       "community": 92
     },
     "trends": {
-      "githubStarsDelta": 136,
-      "githubForksDelta": 26,
-      "openIssuesDelta": -1332,
+      "githubStarsDelta": 187,
+      "githubForksDelta": 33,
+      "openIssuesDelta": -13,
       "marketplaceDownloadsDelta": 0,
-      "communityMentionsDelta": -1,
-      "comparedWith": "2026-12-19T07:50:08.872Z"
+      "communityMentionsDelta": 2,
+      "comparedWith": "2026-12-20T08:01:10.686Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -270,31 +270,31 @@
       ]
     },
     "live": {
-      "githubStars": 72252,
-      "githubForks": 8190,
-      "openIssues": 1926,
+      "githubStars": 72266,
+      "githubForks": 8201,
+      "openIssues": 1930,
       "redditSentiment": 85,
       "redditMentions": 46,
-      "marketplaceDownloads": 6273731,
+      "marketplaceDownloads": 6281296,
       "marketplaceRating": 3.9371256828308105,
-      "pushedAt": "2026-12-18T12:41:03Z",
-      "updatedAt": "2026-12-20T08:01:11.549Z",
+      "pushedAt": "2026-12-21T02:21:50Z",
+      "updatedAt": "2026-12-21T08:48:47.972Z",
       "hnMentions": 50,
-      "hnSentiment": 74,
-      "hnPositiveHits": 7,
-      "hnNegativeHits": 7,
+      "hnSentiment": 75,
+      "hnPositiveHits": 10,
+      "hnNegativeHits": 8,
       "githubWatchers": 289,
-      "githubUpdatedAt": "2026-12-20T07:58:09Z",
+      "githubUpdatedAt": "2026-12-21T07:50:49Z",
       "marketplaceRatingCount": 334,
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:11.549Z",
-        "github": "2026-12-20T08:01:11.549Z",
-        "openVsx": "2026-12-20T08:01:11.549Z",
-        "vsMarketplace": "2026-12-20T08:01:11.549Z"
+        "hackerNews": "2026-12-21T08:48:47.972Z",
+        "github": "2026-12-21T08:48:47.972Z",
+        "openVsx": "2026-12-21T08:48:47.972Z",
+        "vsMarketplace": "2026-12-21T08:48:47.972Z"
       },
       "communityMentions": 50,
-      "communitySentiment": 74,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:11.549Z"
+      "communitySentiment": 75,
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:47.972Z"
     },
     "dimensions": {
       "intelligence": 86,
@@ -305,12 +305,12 @@
       "community": 91
     },
     "trends": {
-      "githubStarsDelta": 19,
-      "githubForksDelta": 21,
-      "openIssuesDelta": 7,
-      "marketplaceDownloadsDelta": 7615,
+      "githubStarsDelta": 14,
+      "githubForksDelta": 11,
+      "openIssuesDelta": 4,
+      "marketplaceDownloadsDelta": 7565,
       "communityMentionsDelta": 0,
-      "comparedWith": "2026-12-19T07:50:08.352Z"
+      "comparedWith": "2026-12-20T08:01:11.549Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -360,17 +360,17 @@
       "redditMentions": 58,
       "marketplaceDownloads": 0,
       "marketplaceRating": 0,
-      "updatedAt": "2026-12-20T08:01:15.778Z",
+      "updatedAt": "2026-12-21T08:48:48.657Z",
       "hnMentions": 50,
       "hnSentiment": 77,
       "hnPositiveHits": 23,
       "hnNegativeHits": 11,
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:15.778Z"
+        "hackerNews": "2026-12-21T08:48:48.657Z"
       },
       "communityMentions": 50,
       "communitySentiment": 77,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:15.778Z"
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:48.657Z"
     },
     "dimensions": {
       "intelligence": 91,
@@ -386,7 +386,7 @@
       "openIssuesDelta": 0,
       "marketplaceDownloadsDelta": 0,
       "communityMentionsDelta": 0,
-      "comparedWith": "2026-12-19T07:50:09.327Z"
+      "comparedWith": "2026-12-20T08:01:15.778Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -427,28 +427,28 @@
       ]
     },
     "live": {
-      "githubStars": 50538,
-      "githubForks": 5198,
-      "openIssues": 2070,
+      "githubStars": 50555,
+      "githubForks": 5196,
+      "openIssues": 2072,
       "redditSentiment": 86,
       "redditMentions": 31,
       "marketplaceDownloads": 0,
       "marketplaceRating": 0,
       "pushedAt": "2026-05-22T14:02:20Z",
-      "updatedAt": "2026-12-20T08:01:16.211Z",
-      "hnMentions": 44,
-      "hnSentiment": 91,
-      "hnPositiveHits": 4,
-      "hnNegativeHits": 1,
+      "updatedAt": "2026-12-21T08:48:48.651Z",
+      "hnMentions": 50,
+      "hnSentiment": 88,
+      "hnPositiveHits": 9,
+      "hnNegativeHits": 3,
       "githubWatchers": 273,
-      "githubUpdatedAt": "2026-12-20T07:58:49Z",
+      "githubUpdatedAt": "2026-12-21T08:02:11Z",
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:16.211Z",
-        "github": "2026-12-20T08:01:16.211Z"
+        "hackerNews": "2026-12-21T08:48:48.651Z",
+        "github": "2026-12-21T08:48:48.651Z"
       },
-      "communityMentions": 44,
-      "communitySentiment": 91,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:16.211Z"
+      "communityMentions": 50,
+      "communitySentiment": 88,
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:48.651Z"
     },
     "dimensions": {
       "intelligence": 85,
@@ -459,12 +459,12 @@
       "community": 88
     },
     "trends": {
-      "githubStarsDelta": 13,
-      "githubForksDelta": 5,
-      "openIssuesDelta": 5,
+      "githubStarsDelta": 17,
+      "githubForksDelta": -2,
+      "openIssuesDelta": 2,
       "marketplaceDownloadsDelta": 0,
-      "communityMentionsDelta": -6,
-      "comparedWith": "2026-12-19T07:50:09.683Z"
+      "communityMentionsDelta": 6,
+      "comparedWith": "2026-12-20T08:01:16.211Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -506,28 +506,28 @@
       ]
     },
     "live": {
-      "githubStars": 97275,
-      "githubForks": 12209,
-      "openIssues": 2836,
+      "githubStars": 97336,
+      "githubForks": 12219,
+      "openIssues": 2838,
       "redditSentiment": 82,
       "redditMentions": 22,
       "marketplaceDownloads": 0,
       "marketplaceRating": 0,
-      "pushedAt": "2026-12-19T16:08:31Z",
-      "updatedAt": "2026-12-20T08:01:16.222Z",
+      "pushedAt": "2026-12-21T02:51:48Z",
+      "updatedAt": "2026-12-21T08:48:48.651Z",
       "hnMentions": 50,
-      "hnSentiment": 90,
-      "hnPositiveHits": 12,
-      "hnNegativeHits": 3,
-      "githubWatchers": 324,
-      "githubUpdatedAt": "2026-12-20T07:49:29Z",
+      "hnSentiment": 95,
+      "hnPositiveHits": 7,
+      "hnNegativeHits": 1,
+      "githubWatchers": 323,
+      "githubUpdatedAt": "2026-12-21T08:19:03Z",
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:16.222Z",
-        "github": "2026-12-20T08:01:16.222Z"
+        "hackerNews": "2026-12-21T08:48:48.651Z",
+        "github": "2026-12-21T08:48:48.651Z"
       },
       "communityMentions": 50,
-      "communitySentiment": 90,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:16.222Z"
+      "communitySentiment": 95,
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:48.651Z"
     },
     "dimensions": {
       "intelligence": 80,
@@ -538,12 +538,12 @@
       "community": 88
     },
     "trends": {
-      "githubStarsDelta": 62,
-      "githubForksDelta": 12,
-      "openIssuesDelta": 16,
+      "githubStarsDelta": 61,
+      "githubForksDelta": 10,
+      "openIssuesDelta": 2,
       "marketplaceDownloadsDelta": 0,
       "communityMentionsDelta": 0,
-      "comparedWith": "2026-12-19T07:50:09.254Z"
+      "comparedWith": "2026-12-20T08:01:16.222Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -591,17 +591,17 @@
       "redditMentions": 36,
       "marketplaceDownloads": 0,
       "marketplaceRating": 0,
-      "updatedAt": "2026-12-20T08:01:15.860Z",
-      "hnMentions": 12,
-      "hnSentiment": 71,
+      "updatedAt": "2026-12-21T08:48:48.632Z",
+      "hnMentions": 7,
+      "hnSentiment": 70,
       "hnPositiveHits": 6,
       "hnNegativeHits": 5,
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:15.860Z"
+        "hackerNews": "2026-12-21T08:48:48.632Z"
       },
-      "communityMentions": 12,
-      "communitySentiment": 71,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:15.860Z"
+      "communityMentions": 7,
+      "communitySentiment": 70,
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:48.632Z"
     },
     "dimensions": {
       "intelligence": 86,
@@ -616,8 +616,8 @@
       "githubForksDelta": 0,
       "openIssuesDelta": 0,
       "marketplaceDownloadsDelta": 0,
-      "communityMentionsDelta": 1,
-      "comparedWith": "2026-12-19T07:50:09.333Z"
+      "communityMentionsDelta": -5,
+      "comparedWith": "2026-12-20T08:01:15.860Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -666,21 +666,21 @@
       "openIssues": 0,
       "redditSentiment": 74,
       "redditMentions": 55,
-      "marketplaceDownloads": 75064351,
+      "marketplaceDownloads": 75066674,
       "marketplaceRating": 4.0772857666015625,
-      "updatedAt": "2026-12-20T08:01:16.691Z",
-      "hnMentions": 21,
-      "hnSentiment": 76,
-      "hnPositiveHits": 9,
-      "hnNegativeHits": 5,
+      "updatedAt": "2026-12-21T08:48:48.892Z",
+      "hnMentions": 17,
+      "hnSentiment": 86,
+      "hnPositiveHits": 4,
+      "hnNegativeHits": 1,
       "marketplaceRatingCount": 1061,
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:16.691Z",
-        "vsMarketplace": "2026-12-20T08:01:16.691Z"
+        "hackerNews": "2026-12-21T08:48:48.892Z",
+        "vsMarketplace": "2026-12-21T08:48:48.892Z"
       },
-      "communityMentions": 21,
-      "communitySentiment": 76,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:16.691Z"
+      "communityMentions": 17,
+      "communitySentiment": 86,
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:48.892Z"
     },
     "dimensions": {
       "intelligence": 86,
@@ -694,9 +694,9 @@
       "githubStarsDelta": 0,
       "githubForksDelta": 0,
       "openIssuesDelta": 0,
-      "marketplaceDownloadsDelta": 1096,
-      "communityMentionsDelta": 3,
-      "comparedWith": "2026-12-19T07:50:10.504Z"
+      "marketplaceDownloadsDelta": 2323,
+      "communityMentionsDelta": -4,
+      "comparedWith": "2026-12-20T08:01:16.691Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -744,17 +744,17 @@
       "redditMentions": 42,
       "marketplaceDownloads": 0,
       "marketplaceRating": 0,
-      "updatedAt": "2026-12-20T08:01:20.816Z",
+      "updatedAt": "2026-12-21T08:48:48.968Z",
       "hnMentions": 50,
-      "hnSentiment": 77,
-      "hnPositiveHits": 36,
-      "hnNegativeHits": 13,
+      "hnSentiment": 84,
+      "hnPositiveHits": 35,
+      "hnNegativeHits": 9,
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:20.816Z"
+        "hackerNews": "2026-12-21T08:48:48.968Z"
       },
       "communityMentions": 50,
-      "communitySentiment": 77,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:20.816Z"
+      "communitySentiment": 84,
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:48.968Z"
     },
     "dimensions": {
       "intelligence": 95,
@@ -770,7 +770,7 @@
       "openIssuesDelta": 0,
       "marketplaceDownloadsDelta": 0,
       "communityMentionsDelta": 0,
-      "comparedWith": "2026-12-19T07:50:10.295Z"
+      "comparedWith": "2026-12-20T08:01:20.816Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -819,31 +819,31 @@
       ]
     },
     "live": {
-      "githubStars": 36698,
-      "githubForks": 5648,
-      "openIssues": 889,
+      "githubStars": 36708,
+      "githubForks": 5649,
+      "openIssues": 897,
       "redditSentiment": 82,
       "redditMentions": 24,
-      "marketplaceDownloads": 4725810,
+      "marketplaceDownloads": 4732406,
       "marketplaceRating": 3.130000114440918,
-      "pushedAt": "2026-12-19T17:44:05Z",
-      "updatedAt": "2026-12-20T08:01:17.319Z",
+      "pushedAt": "2026-12-20T11:00:14Z",
+      "updatedAt": "2026-12-21T08:48:49.119Z",
       "hnMentions": 50,
-      "hnSentiment": 62,
-      "hnPositiveHits": 38,
-      "hnNegativeHits": 24,
+      "hnSentiment": 72,
+      "hnPositiveHits": 34,
+      "hnNegativeHits": 16,
       "githubWatchers": 167,
-      "githubUpdatedAt": "2026-12-20T06:28:19Z",
+      "githubUpdatedAt": "2026-12-21T08:20:46Z",
       "marketplaceRatingCount": 200,
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:17.319Z",
-        "github": "2026-12-20T08:01:17.319Z",
-        "openVsx": "2026-12-20T08:01:17.319Z",
-        "vsMarketplace": "2026-12-20T08:01:17.319Z"
+        "hackerNews": "2026-12-21T08:48:49.119Z",
+        "github": "2026-12-21T08:48:49.119Z",
+        "openVsx": "2026-12-21T08:48:49.119Z",
+        "vsMarketplace": "2026-12-21T08:48:49.119Z"
       },
       "communityMentions": 50,
-      "communitySentiment": 62,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:17.319Z"
+      "communitySentiment": 72,
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:49.119Z"
     },
     "dimensions": {
       "intelligence": 81,
@@ -854,12 +854,12 @@
       "community": 86
     },
     "trends": {
-      "githubStarsDelta": 0,
-      "githubForksDelta": 3,
-      "openIssuesDelta": 11,
-      "marketplaceDownloadsDelta": 804,
+      "githubStarsDelta": 10,
+      "githubForksDelta": 1,
+      "openIssuesDelta": 8,
+      "marketplaceDownloadsDelta": 6596,
       "communityMentionsDelta": 0,
-      "comparedWith": "2026-12-19T07:50:10.035Z"
+      "comparedWith": "2026-12-20T08:01:17.319Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -903,7 +903,7 @@
       ]
     },
     "live": {
-      "githubStars": 24218,
+      "githubStars": 24219,
       "githubForks": 3448,
       "openIssues": 1024,
       "redditSentiment": 80,
@@ -911,20 +911,20 @@
       "marketplaceDownloads": 0,
       "marketplaceRating": 4.5,
       "pushedAt": "2026-05-15T18:08:47Z",
-      "updatedAt": "2026-12-20T08:01:20.685Z",
-      "hnMentions": 39,
-      "hnSentiment": 64,
-      "hnPositiveHits": 40,
-      "hnNegativeHits": 21,
+      "updatedAt": "2026-12-21T08:48:48.993Z",
+      "hnMentions": 19,
+      "hnSentiment": 61,
+      "hnPositiveHits": 19,
+      "hnNegativeHits": 16,
       "githubWatchers": 1,
-      "githubUpdatedAt": "2026-12-20T06:08:10Z",
+      "githubUpdatedAt": "2026-12-20T21:03:31Z",
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:20.685Z",
-        "github": "2026-12-20T08:01:20.685Z"
+        "hackerNews": "2026-12-21T08:48:48.993Z",
+        "github": "2026-12-21T08:48:48.993Z"
       },
-      "communityMentions": 39,
-      "communitySentiment": 64,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:20.685Z"
+      "communityMentions": 19,
+      "communitySentiment": 61,
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:48.993Z"
     },
     "dimensions": {
       "intelligence": 82,
@@ -935,12 +935,12 @@
       "community": 82
     },
     "trends": {
-      "githubStarsDelta": 2,
-      "githubForksDelta": 2,
+      "githubStarsDelta": 1,
+      "githubForksDelta": 0,
       "openIssuesDelta": 0,
       "marketplaceDownloadsDelta": 0,
-      "communityMentionsDelta": 12,
-      "comparedWith": "2026-12-19T07:50:10.048Z"
+      "communityMentionsDelta": -20,
+      "comparedWith": "2026-12-20T08:01:20.685Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -996,20 +996,20 @@
       "redditMentions": 23,
       "marketplaceDownloads": 3977599,
       "marketplaceRating": 4.726222991943359,
-      "updatedAt": "2026-12-20T08:01:25.367Z",
-      "hnMentions": 4,
-      "hnSentiment": 93,
-      "hnPositiveHits": 1,
+      "updatedAt": "2026-12-21T08:48:49.348Z",
+      "hnMentions": 10,
+      "hnSentiment": 54,
+      "hnPositiveHits": 0,
       "hnNegativeHits": 0,
       "marketplaceRatingCount": 1472,
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:25.367Z",
-        "openVsx": "2026-12-20T08:01:25.367Z",
-        "vsMarketplace": "2026-12-20T08:01:25.367Z"
+        "hackerNews": "2026-12-21T08:48:49.348Z",
+        "openVsx": "2026-12-21T08:48:49.348Z",
+        "vsMarketplace": "2026-12-21T08:48:49.348Z"
       },
-      "communityMentions": 4,
-      "communitySentiment": 93,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:25.367Z"
+      "communityMentions": 10,
+      "communitySentiment": 54,
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:49.348Z"
     },
     "dimensions": {
       "intelligence": 76,
@@ -1024,8 +1024,8 @@
       "githubForksDelta": 0,
       "openIssuesDelta": 0,
       "marketplaceDownloadsDelta": 0,
-      "communityMentionsDelta": 2,
-      "comparedWith": "2026-12-19T07:50:10.685Z"
+      "communityMentionsDelta": 6,
+      "comparedWith": "2026-12-20T08:01:25.367Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -1080,22 +1080,22 @@
       "openIssues": 0,
       "redditSentiment": 70,
       "redditMentions": 18,
-      "marketplaceDownloads": 9674093,
+      "marketplaceDownloads": 9674590,
       "marketplaceRating": 4.029315948486328,
-      "updatedAt": "2026-12-20T08:01:25.403Z",
-      "hnMentions": 11,
-      "hnSentiment": 94,
-      "hnPositiveHits": 2,
+      "updatedAt": "2026-12-21T08:48:49.354Z",
+      "hnMentions": 0,
+      "hnSentiment": 52,
+      "hnPositiveHits": 0,
       "hnNegativeHits": 0,
       "marketplaceRatingCount": 614,
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:25.403Z",
-        "openVsx": "2026-12-20T08:01:25.403Z",
-        "vsMarketplace": "2026-12-20T08:01:25.403Z"
+        "hackerNews": "2026-12-21T08:48:49.354Z",
+        "openVsx": "2026-12-21T08:48:49.354Z",
+        "vsMarketplace": "2026-12-21T08:48:49.354Z"
       },
-      "communityMentions": 11,
-      "communitySentiment": 94,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:25.403Z"
+      "communityMentions": 0,
+      "communitySentiment": 52,
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:49.354Z"
     },
     "dimensions": {
       "intelligence": 73,
@@ -1109,9 +1109,9 @@
       "githubStarsDelta": 0,
       "githubForksDelta": 0,
       "openIssuesDelta": 0,
-      "marketplaceDownloadsDelta": 229,
-      "communityMentionsDelta": 10,
-      "comparedWith": "2026-12-19T07:50:10.703Z"
+      "marketplaceDownloadsDelta": 497,
+      "communityMentionsDelta": -11,
+      "comparedWith": "2026-12-20T08:01:25.403Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -1158,30 +1158,30 @@
       ]
     },
     "live": {
-      "githubStars": 1997,
-      "githubForks": 820,
+      "githubStars": 1998,
+      "githubForks": 821,
       "openIssues": 982,
       "redditSentiment": 72,
       "redditMentions": 16,
-      "marketplaceDownloads": 1905409,
+      "marketplaceDownloads": 1905683,
       "marketplaceRating": 3.9629628658294678,
       "pushedAt": "2026-12-19T00:13:10Z",
-      "updatedAt": "2026-12-20T08:01:25.218Z",
+      "updatedAt": "2026-12-21T08:48:49.502Z",
       "hnMentions": 0,
       "hnSentiment": 52,
       "hnPositiveHits": 0,
       "hnNegativeHits": 0,
       "githubWatchers": 75,
-      "githubUpdatedAt": "2026-12-17T01:02:28Z",
+      "githubUpdatedAt": "2026-12-21T03:24:19Z",
       "marketplaceRatingCount": 54,
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:25.218Z",
-        "github": "2026-12-20T08:01:25.218Z",
-        "vsMarketplace": "2026-12-20T08:01:25.218Z"
+        "hackerNews": "2026-12-21T08:48:49.502Z",
+        "github": "2026-12-21T08:48:49.502Z",
+        "vsMarketplace": "2026-12-21T08:48:49.502Z"
       },
       "communityMentions": 0,
       "communitySentiment": 52,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:25.218Z"
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:49.502Z"
     },
     "dimensions": {
       "intelligence": 78,
@@ -1192,12 +1192,12 @@
       "community": 77
     },
     "trends": {
-      "githubStarsDelta": 0,
-      "githubForksDelta": 0,
+      "githubStarsDelta": 1,
+      "githubForksDelta": 1,
       "openIssuesDelta": 0,
-      "marketplaceDownloadsDelta": 247,
+      "marketplaceDownloadsDelta": 274,
       "communityMentionsDelta": 0,
-      "comparedWith": "2026-12-19T07:50:10.770Z"
+      "comparedWith": "2026-12-20T08:01:25.218Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -1249,14 +1249,14 @@
     },
     "live": {
       "githubStars": 3790,
-      "githubForks": 483,
+      "githubForks": 482,
       "openIssues": 43,
       "redditSentiment": 76,
       "redditMentions": 14,
-      "marketplaceDownloads": 914239,
+      "marketplaceDownloads": 914325,
       "marketplaceRating": 3.979865789413452,
       "pushedAt": "2025-08-01T14:31:09Z",
-      "updatedAt": "2026-12-20T08:01:25.229Z",
+      "updatedAt": "2026-12-21T08:48:49.424Z",
       "hnMentions": 0,
       "hnSentiment": 52,
       "hnPositiveHits": 0,
@@ -1265,14 +1265,14 @@
       "githubUpdatedAt": "2026-12-16T23:29:07Z",
       "marketplaceRatingCount": 149,
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:25.229Z",
-        "github": "2026-12-20T08:01:25.229Z",
-        "openVsx": "2026-12-20T08:01:25.229Z",
-        "vsMarketplace": "2026-12-20T08:01:25.229Z"
+        "hackerNews": "2026-12-21T08:48:49.424Z",
+        "github": "2026-12-21T08:48:49.424Z",
+        "openVsx": "2026-12-21T08:48:49.424Z",
+        "vsMarketplace": "2026-12-21T08:48:49.424Z"
       },
       "communityMentions": 0,
       "communitySentiment": 52,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:25.229Z"
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:49.424Z"
     },
     "dimensions": {
       "intelligence": 78,
@@ -1284,11 +1284,11 @@
     },
     "trends": {
       "githubStarsDelta": 0,
-      "githubForksDelta": 0,
+      "githubForksDelta": -1,
       "openIssuesDelta": 0,
-      "marketplaceDownloadsDelta": 94,
+      "marketplaceDownloadsDelta": 86,
       "communityMentionsDelta": 0,
-      "comparedWith": "2026-12-19T07:50:10.776Z"
+      "comparedWith": "2026-12-20T08:01:25.229Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -1336,30 +1336,30 @@
       ]
     },
     "live": {
-      "githubStars": 17159,
-      "githubForks": 2311,
-      "openIssues": 161,
+      "githubStars": 17165,
+      "githubForks": 2313,
+      "openIssues": 198,
       "redditSentiment": 78,
       "redditMentions": 10,
       "marketplaceDownloads": 913032,
       "marketplaceRating": 4.678861618041992,
       "pushedAt": "2026-12-19T20:57:15Z",
-      "updatedAt": "2026-12-20T08:01:28.868Z",
+      "updatedAt": "2026-12-21T08:48:50.066Z",
       "hnMentions": 0,
       "hnSentiment": 52,
       "hnPositiveHits": 0,
       "hnNegativeHits": 0,
       "githubWatchers": 61,
-      "githubUpdatedAt": "2026-12-20T06:55:34Z",
+      "githubUpdatedAt": "2026-12-20T22:48:37Z",
       "marketplaceRatingCount": 492,
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:28.868Z",
-        "github": "2026-12-20T08:01:28.868Z",
-        "vsMarketplace": "2026-12-20T08:01:28.868Z"
+        "hackerNews": "2026-12-21T08:48:50.066Z",
+        "github": "2026-12-21T08:48:50.066Z",
+        "vsMarketplace": "2026-12-21T08:48:50.066Z"
       },
       "communityMentions": 0,
       "communitySentiment": 52,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:28.868Z"
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:50.066Z"
     },
     "dimensions": {
       "intelligence": 79,
@@ -1370,12 +1370,12 @@
       "community": 74
     },
     "trends": {
-      "githubStarsDelta": 12,
+      "githubStarsDelta": 6,
       "githubForksDelta": 2,
-      "openIssuesDelta": 2,
+      "openIssuesDelta": 37,
       "marketplaceDownloadsDelta": 0,
       "communityMentionsDelta": 0,
-      "comparedWith": "2026-12-19T07:50:11.254Z"
+      "comparedWith": "2026-12-20T08:01:28.868Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -1424,17 +1424,17 @@
       "redditMentions": 12,
       "marketplaceDownloads": 0,
       "marketplaceRating": 0,
-      "updatedAt": "2026-12-20T08:01:29.877Z",
+      "updatedAt": "2026-12-21T08:48:49.709Z",
       "hnMentions": 2,
       "hnSentiment": 52,
       "hnPositiveHits": 0,
       "hnNegativeHits": 0,
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:29.877Z"
+        "hackerNews": "2026-12-21T08:48:49.709Z"
       },
       "communityMentions": 2,
       "communitySentiment": 52,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:29.877Z"
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:49.709Z"
     },
     "dimensions": {
       "intelligence": 82,
@@ -1449,8 +1449,8 @@
       "githubForksDelta": 0,
       "openIssuesDelta": 0,
       "marketplaceDownloadsDelta": 0,
-      "communityMentionsDelta": 1,
-      "comparedWith": "2026-12-19T07:50:11.444Z"
+      "communityMentionsDelta": 0,
+      "comparedWith": "2026-12-20T08:01:29.877Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -1497,17 +1497,17 @@
       "redditMentions": 20,
       "marketplaceDownloads": 0,
       "marketplaceRating": 0,
-      "updatedAt": "2026-12-20T08:01:29.513Z",
+      "updatedAt": "2026-12-21T08:48:49.692Z",
       "hnMentions": 2,
       "hnSentiment": 52,
       "hnPositiveHits": 0,
       "hnNegativeHits": 0,
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:29.513Z"
+        "hackerNews": "2026-12-21T08:48:49.692Z"
       },
       "communityMentions": 2,
       "communitySentiment": 52,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:29.513Z"
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:49.692Z"
     },
     "dimensions": {
       "intelligence": 80,
@@ -1523,7 +1523,7 @@
       "openIssuesDelta": 0,
       "marketplaceDownloadsDelta": 0,
       "communityMentionsDelta": 0,
-      "comparedWith": "2026-12-19T07:50:11.057Z"
+      "comparedWith": "2026-12-20T08:01:29.513Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -1570,17 +1570,17 @@
       "redditMentions": 30,
       "marketplaceDownloads": 0,
       "marketplaceRating": 0,
-      "updatedAt": "2026-12-20T08:01:30.240Z",
+      "updatedAt": "2026-12-21T08:48:49.817Z",
       "hnMentions": 50,
-      "hnSentiment": 74,
-      "hnPositiveHits": 36,
-      "hnNegativeHits": 15,
+      "hnSentiment": 66,
+      "hnPositiveHits": 41,
+      "hnNegativeHits": 21,
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:30.240Z"
+        "hackerNews": "2026-12-21T08:48:49.817Z"
       },
       "communityMentions": 50,
-      "communitySentiment": 74,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:30.240Z"
+      "communitySentiment": 66,
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:49.817Z"
     },
     "dimensions": {
       "intelligence": 85,
@@ -1596,7 +1596,7 @@
       "openIssuesDelta": 0,
       "marketplaceDownloadsDelta": 0,
       "communityMentionsDelta": 0,
-      "comparedWith": "2026-12-19T07:50:11.147Z"
+      "comparedWith": "2026-12-20T08:01:30.240Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -1646,24 +1646,24 @@
       "openIssues": 346,
       "redditSentiment": 79,
       "redditMentions": 14,
-      "marketplaceDownloads": 42701,
+      "marketplaceDownloads": 42776,
       "marketplaceRating": 5,
       "pushedAt": "2026-06-30T20:38:02Z",
-      "updatedAt": "2026-12-20T08:01:34.240Z",
+      "updatedAt": "2026-12-21T08:48:50.367Z",
       "hnMentions": 8,
       "hnSentiment": 82,
       "hnPositiveHits": 3,
       "hnNegativeHits": 1,
       "githubWatchers": 180,
-      "githubUpdatedAt": "2026-12-20T06:16:00Z",
+      "githubUpdatedAt": "2026-12-21T08:24:16Z",
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:34.240Z",
-        "github": "2026-12-20T08:01:34.240Z",
-        "openVsx": "2026-12-20T08:01:34.240Z"
+        "hackerNews": "2026-12-21T08:48:50.367Z",
+        "github": "2026-12-21T08:48:50.367Z",
+        "openVsx": "2026-12-21T08:48:50.367Z"
       },
       "communityMentions": 8,
       "communitySentiment": 82,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:34.240Z"
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:50.367Z"
     },
     "dimensions": {
       "intelligence": 74,
@@ -1677,9 +1677,9 @@
       "githubStarsDelta": 0,
       "githubForksDelta": 0,
       "openIssuesDelta": 0,
-      "marketplaceDownloadsDelta": 12,
-      "communityMentionsDelta": -1,
-      "comparedWith": "2026-12-19T07:50:11.722Z"
+      "marketplaceDownloadsDelta": 75,
+      "communityMentionsDelta": 0,
+      "comparedWith": "2026-12-20T08:01:34.240Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -1722,28 +1722,28 @@
       ]
     },
     "live": {
-      "githubStars": 28680,
-      "githubForks": 2663,
-      "openIssues": 4,
+      "githubStars": 28678,
+      "githubForks": 2662,
+      "openIssues": 5,
       "redditSentiment": 78,
       "redditMentions": 12,
       "marketplaceDownloads": 0,
       "marketplaceRating": 0,
-      "pushedAt": "2026-12-20T07:35:07Z",
-      "updatedAt": "2026-12-20T08:01:35.215Z",
+      "pushedAt": "2026-12-21T08:45:53Z",
+      "updatedAt": "2026-12-21T08:48:50.431Z",
       "hnMentions": 50,
-      "hnSentiment": 93,
-      "hnPositiveHits": 5,
-      "hnNegativeHits": 1,
+      "hnSentiment": 86,
+      "hnPositiveHits": 10,
+      "hnNegativeHits": 4,
       "githubWatchers": 2,
-      "githubUpdatedAt": "2026-12-20T07:57:34Z",
+      "githubUpdatedAt": "2026-12-20T22:31:44Z",
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:35.215Z",
-        "github": "2026-12-20T08:01:35.215Z"
+        "hackerNews": "2026-12-21T08:48:50.431Z",
+        "github": "2026-12-21T08:48:50.431Z"
       },
       "communityMentions": 50,
-      "communitySentiment": 93,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:35.215Z"
+      "communitySentiment": 86,
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:50.431Z"
     },
     "dimensions": {
       "intelligence": 77,
@@ -1754,12 +1754,12 @@
       "community": 79
     },
     "trends": {
-      "githubStarsDelta": -5,
-      "githubForksDelta": 0,
-      "openIssuesDelta": 4,
+      "githubStarsDelta": -2,
+      "githubForksDelta": -1,
+      "openIssuesDelta": 1,
       "marketplaceDownloadsDelta": 0,
       "communityMentionsDelta": 0,
-      "comparedWith": "2026-12-19T07:50:11.778Z"
+      "comparedWith": "2026-12-20T08:01:35.215Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -1809,7 +1809,7 @@
       "marketplaceDownloads": 0,
       "marketplaceRating": 0,
       "pushedAt": "2025-05-20T13:40:04Z",
-      "updatedAt": "2026-12-20T08:01:34.614Z",
+      "updatedAt": "2026-12-21T08:48:50.445Z",
       "hnMentions": 1,
       "hnSentiment": 52,
       "hnPositiveHits": 0,
@@ -1817,12 +1817,12 @@
       "githubWatchers": 7,
       "githubUpdatedAt": "2026-12-15T23:27:38Z",
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:34.614Z",
-        "github": "2026-12-20T08:01:34.614Z"
+        "hackerNews": "2026-12-21T08:48:50.445Z",
+        "github": "2026-12-21T08:48:50.445Z"
       },
       "communityMentions": 1,
       "communitySentiment": 52,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:34.614Z"
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:50.445Z"
     },
     "dimensions": {
       "intelligence": 72,
@@ -1838,7 +1838,7 @@
       "openIssuesDelta": 0,
       "marketplaceDownloadsDelta": 0,
       "communityMentionsDelta": 0,
-      "comparedWith": "2026-12-19T07:50:11.748Z"
+      "comparedWith": "2026-12-20T08:01:34.614Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -1888,21 +1888,21 @@
       "openIssues": 0,
       "redditSentiment": 82,
       "redditMentions": 16,
-      "marketplaceDownloads": 429553,
+      "marketplaceDownloads": 429597,
       "marketplaceRating": 3.7826087474823,
-      "updatedAt": "2026-12-20T08:01:34.873Z",
+      "updatedAt": "2026-12-21T08:48:50.295Z",
       "hnMentions": 1,
       "hnSentiment": 69,
       "hnPositiveHits": 3,
       "hnNegativeHits": 3,
       "marketplaceRatingCount": 46,
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:34.873Z",
-        "vsMarketplace": "2026-12-20T08:01:34.873Z"
+        "hackerNews": "2026-12-21T08:48:50.295Z",
+        "vsMarketplace": "2026-12-21T08:48:50.295Z"
       },
       "communityMentions": 1,
       "communitySentiment": 69,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:34.873Z"
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:50.295Z"
     },
     "dimensions": {
       "intelligence": 76,
@@ -1916,9 +1916,9 @@
       "githubStarsDelta": 0,
       "githubForksDelta": 0,
       "openIssuesDelta": 0,
-      "marketplaceDownloadsDelta": 91,
-      "communityMentionsDelta": -2,
-      "comparedWith": "2026-12-19T07:50:11.658Z"
+      "marketplaceDownloadsDelta": 44,
+      "communityMentionsDelta": 0,
+      "comparedWith": "2026-12-20T08:01:34.873Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -1966,17 +1966,17 @@
       "redditMentions": 18,
       "marketplaceDownloads": 0,
       "marketplaceRating": 0,
-      "updatedAt": "2026-12-20T08:01:38.599Z",
+      "updatedAt": "2026-12-21T08:48:50.770Z",
       "hnMentions": 50,
       "hnSentiment": 88,
       "hnPositiveHits": 9,
       "hnNegativeHits": 3,
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:38.599Z"
+        "hackerNews": "2026-12-21T08:48:50.770Z"
       },
       "communityMentions": 50,
       "communitySentiment": 88,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:38.599Z"
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:50.770Z"
     },
     "dimensions": {
       "intelligence": 81,
@@ -1992,7 +1992,7 @@
       "openIssuesDelta": 0,
       "marketplaceDownloadsDelta": 0,
       "communityMentionsDelta": 0,
-      "comparedWith": "2026-12-19T07:50:12.064Z"
+      "comparedWith": "2026-12-20T08:01:38.599Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -2039,17 +2039,17 @@
       "redditMentions": 11,
       "marketplaceDownloads": 0,
       "marketplaceRating": 0,
-      "updatedAt": "2026-12-20T08:01:38.649Z",
+      "updatedAt": "2026-12-21T08:48:50.771Z",
       "hnMentions": 50,
-      "hnSentiment": 85,
-      "hnPositiveHits": 13,
-      "hnNegativeHits": 5,
+      "hnSentiment": 89,
+      "hnPositiveHits": 11,
+      "hnNegativeHits": 3,
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:38.649Z"
+        "hackerNews": "2026-12-21T08:48:50.771Z"
       },
       "communityMentions": 50,
-      "communitySentiment": 85,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:38.649Z"
+      "communitySentiment": 89,
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:50.771Z"
     },
     "dimensions": {
       "intelligence": 78,
@@ -2065,7 +2065,7 @@
       "openIssuesDelta": 0,
       "marketplaceDownloadsDelta": 0,
       "communityMentionsDelta": 0,
-      "comparedWith": "2026-12-19T07:50:12.129Z"
+      "comparedWith": "2026-12-20T08:01:38.649Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -2112,17 +2112,17 @@
       "redditMentions": 12,
       "marketplaceDownloads": 0,
       "marketplaceRating": 0,
-      "updatedAt": "2026-12-20T08:01:35.998Z",
-      "hnMentions": 50,
-      "hnSentiment": 72,
-      "hnPositiveHits": 34,
-      "hnNegativeHits": 16,
+      "updatedAt": "2026-12-21T08:48:50.949Z",
+      "hnMentions": 33,
+      "hnSentiment": 73,
+      "hnPositiveHits": 26,
+      "hnNegativeHits": 12,
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:35.998Z"
+        "hackerNews": "2026-12-21T08:48:50.949Z"
       },
-      "communityMentions": 50,
-      "communitySentiment": 72,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:35.998Z"
+      "communityMentions": 33,
+      "communitySentiment": 73,
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:50.949Z"
     },
     "dimensions": {
       "intelligence": 84,
@@ -2137,8 +2137,8 @@
       "githubForksDelta": 0,
       "openIssuesDelta": 0,
       "marketplaceDownloadsDelta": 0,
-      "communityMentionsDelta": 4,
-      "comparedWith": "2026-12-19T07:50:12.051Z"
+      "communityMentionsDelta": -17,
+      "comparedWith": "2026-12-20T08:01:35.998Z"
     },
     "sourceStatus": {
       "reddit": "error",
@@ -2179,28 +2179,28 @@
       ]
     },
     "live": {
-      "githubStars": 57914,
-      "githubForks": 6813,
-      "openIssues": 635,
+      "githubStars": 57959,
+      "githubForks": 6821,
+      "openIssues": 651,
       "redditSentiment": 80,
       "redditMentions": 10,
       "marketplaceDownloads": 0,
       "marketplaceRating": 0,
       "pushedAt": "2026-12-19T12:20:03Z",
-      "updatedAt": "2026-12-20T08:01:39.127Z",
+      "updatedAt": "2026-12-21T08:48:51.076Z",
       "hnMentions": 33,
-      "hnSentiment": 82,
-      "hnPositiveHits": 9,
+      "hnSentiment": 84,
+      "hnPositiveHits": 12,
       "hnNegativeHits": 4,
       "githubWatchers": 279,
-      "githubUpdatedAt": "2026-12-20T07:33:58Z",
+      "githubUpdatedAt": "2026-12-21T08:39:49Z",
       "sourceUpdatedAt": {
-        "hackerNews": "2026-12-20T08:01:39.127Z",
-        "github": "2026-12-20T08:01:39.127Z"
+        "hackerNews": "2026-12-21T08:48:51.076Z",
+        "github": "2026-12-21T08:48:51.076Z"
       },
       "communityMentions": 33,
-      "communitySentiment": 82,
-      "lastSuccessfulUpdateAt": "2026-12-20T08:01:39.127Z"
+      "communitySentiment": 84,
+      "lastSuccessfulUpdateAt": "2026-12-21T08:48:51.076Z"
     },
     "dimensions": {
       "intelligence": 78,
@@ -2211,12 +2211,12 @@
       "community": 78
     },
     "trends": {
-      "githubStarsDelta": 44,
-      "githubForksDelta": 14,
-      "openIssuesDelta": 23,
+      "githubStarsDelta": 45,
+      "githubForksDelta": 8,
+      "openIssuesDelta": 16,
       "marketplaceDownloadsDelta": 0,
-      "communityMentionsDelta": 2,
-      "comparedWith": "2026-12-19T07:50:12.219Z"
+      "communityMentionsDelta": 0,
+      "comparedWith": "2026-12-20T08:01:39.127Z"
     },
     "sourceStatus": {
       "reddit": "error",
